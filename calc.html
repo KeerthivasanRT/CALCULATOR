@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keerthi's calc</title>
+  <style>
+    body {
+      background-image: url('https://slidechef.net/wp-content/uploads/2021/10/Math-Background-for-PPT.jpg');
+          background-repeat: no-repeat;
+          background-size: cover;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          margin: 0%;
+    }
+    button {
+        background: rgb(230, 221, 173);
+        cursor: pointer;
+         padding: 15px;
+         font-size: 18px;
+         border-radius: 30px;
+         border: none;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        width: 80px;
+        height: 80px;
+        font-size: 30px;
+}
+
+button:hover {
+  background: deepskyblue;
+  color: white;
+}
+    .clr {
+        background: red;
+        color:brown ;
+    }
+    .lipi{
+        background:green ;
+    }
+    input{
+        height: 80px;
+        width: 100%;
+        font-size: 30px;
+    
+    } 
+    #display{background-image: url('https://slidechef.net/wp-content/uploads/2021/10/Math-Background-for-PPT.jpg');}
+   
+    </style>
+</head>
+<body>
+  <div id="give">
+    <table border="7" align="center"> 
+      <tr>
+        <td colspan="7"><input type="text" id="display" readonly></td> <br> <br>
+      </tr>
+      <tr>
+        <td><button onclick="press('7')">7</button></td>
+        <td><button onclick="press('8')">8</button></td>
+        <td><button onclick="press('9')">9</button></td>
+        <td><button onclick="press('*')">*</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="press('4')">4</button></td>
+        <td><button onclick="press('5')">5</button></td>
+        <td><button onclick="press('6')">6</button></td>
+        <td><button onclick="press('-')">-</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="press('1')">1</button></td>
+        <td><button onclick="press('2')">2</button></td>
+        <td><button onclick="press('3')">3</button></td>
+        <td><button onclick="press('+')">+</button></td>
+      </tr>
+      <tr>
+        <td><button onclick="press('/')">/</button></td>
+        <td><button onclick="press('0')">0</button></td>
+        <td><button onclick="press('.')">.</button></td>
+        <td><button class="lipi"  onclick="calculate()">=</button></td>        
+      </tr>
+      <tr>
+        <td colspan="4" align="center" ><button width="100px" class="clr" onclick="clearDisplay()">C</button></td>
+      </tr>
+    </table>
+  </div>
+
+  
+</body>
+</html>
